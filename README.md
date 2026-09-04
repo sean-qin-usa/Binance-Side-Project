@@ -1,18 +1,11 @@
-Project from September 2024 - April 2025
+# Binance Pair-Trading Side Project
 
-Data used was 1s samples from 2025 on BTC and ETH from the Binance website. 
+September 2024 – April 2025. Data is 1-second BTC and ETH klines from [data.binance.vision](https://data.binance.vision/?prefix=data/spot/daily/klines/ETHUSDT/1s/).
 
-https://data.binance.vision/?prefix=data/spot/daily/klines/ETHUSDT/1s/ 
+The strategy does not generate positive returns, even pre-fees, so the value of the project is the pipeline: data download and processing, the statistical analysis, and the backtest mechanics.
 
-While the model itself doesn't seem to generate positive returns (even pre-fees and live implementation), this was still a valuable learning experience in data processing, data analysis, modelling (specifically financial models), machine learning (OLS), as well as learning to debug efficiently and format code cleanly to an industry standard. 
+## What was built
 
-I look forward to future projects which may build on the skills cultivated here as well as new ventures into the coding and financial industry.
-
-
-Details:
-
-- Researched a pair trading strategy in the crypto market using Binance data; added rolling OLS hedge ratios (time-varying β), cointegration residuals, and z-score entry/exit logic with hysteresis, stop-loss, and max-hold.
-
-- Wrote Python program to download market data; processed and analyzed the data visually and statistically; calculated beta and spread between different pairs; implemented one-bar execution delay, per-leg transaction/spread costs, turnover accounting, volatility targeting on residual risk, and visualizations of residuals, thresholds, and cumulative PnL.
-
-- Used scikit-learn to fit linear predictive models for trading signals; added a walk-forward grid search to tune beta window, entry/exit bands, and volatility targets; reported Sharpe, hit rate, and turnover.
+- A pair-trading strategy on Binance crypto data: rolling OLS hedge ratios (time-varying β), cointegration residuals, and z-score entry/exit logic with hysteresis, stop-loss, and max-hold.
+- A Python downloader and the processing and analysis behind it: beta and spread between pairs, one-bar execution delay, per-leg transaction/spread costs, turnover accounting, volatility targeting on residual risk, and visualizations of residuals, thresholds, and cumulative PnL.
+- scikit-learn linear predictive models for trading signals, with a walk-forward grid search over beta window, entry/exit bands, and volatility targets; Sharpe, hit rate, and turnover reported.
